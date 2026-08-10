@@ -49,6 +49,32 @@
 
 <br/>
 
+<p align="center">
+  <img src="docs/shadcn-desktop-dark.jpg" alt="Reasonix 桌面端 — 深色" width="900"/>
+</p>
+
+<p align="center">
+  <img src="docs/shadcn-desktop-light.jpg" alt="Reasonix 桌面端 — 浅色与文件浏览器" width="900"/>
+</p>
+
+<p align="center">
+  <img src="docs/shadcn-desktop-creation.jpg" alt="Reasonix 桌面端 — 创作模式" width="900"/>
+</p>
+
+<br/>
+
+> [!NOTE]
+> **本分支采用 shadcn/ui 视觉体系。**
+> 桌面端前端已按 [shadcn/ui](https://ui.shadcn.com/) 的设计语言重建：无色相的中性
+> 灰阶、近白／近黑的主操作、极细边框、统一派生的圆角阶梯，以及克制的阴影层级。
+> 六个主题方向分别映射到 shadcn 的权威基色（neutral / mauve / zinc / taupe /
+> mist / olive），经典与工作台两种布局也重新按同一控件密度排布。功能、布局结构与
+> 交互均未改变 —— 这是纯视觉改动，且打包后的 CSS 比原先更小。
+>
+> 上游项目：**[esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)** · MIT
+
+<br/>
+
 > [!IMPORTANT]
 > **加入社区 · Community** — 双语 Discord，提供安装答疑（`#help` / `#求助`）、工作流展示与功能想法。→ **<https://discord.gg/XF78rEME2D>**
 
@@ -216,3 +242,9 @@ CLI 进阶用法和详细配置见 **[CLI 命令参考](./docs/CLI.zh-CN.md)**�
 <p align="center">
   <img src=".github/sponsor/wechat-pay.jpg" alt="微信支付收款码" width="180"/>
 </p>
+
+---
+
+## 致谢
+
+本项目受 [LINUX DO](https://linux.do) 社区启发和支持。

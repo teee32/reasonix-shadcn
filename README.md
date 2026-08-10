@@ -49,6 +49,35 @@
 
 <br/>
 
+<p align="center">
+  <img src="docs/shadcn-desktop-dark.jpg" alt="Reasonix desktop — dark" width="900"/>
+</p>
+
+<p align="center">
+  <img src="docs/shadcn-desktop-light.jpg" alt="Reasonix desktop — light with the file browser" width="900"/>
+</p>
+
+<p align="center">
+  <img src="docs/shadcn-desktop-creation.jpg" alt="Reasonix desktop — creation mode" width="900"/>
+</p>
+
+<br/>
+
+> [!NOTE]
+> **This fork ships a shadcn/ui visual layer.**
+> The desktop frontend has been rebuilt on [shadcn/ui](https://ui.shadcn.com/)'s
+> design language: a hueless neutral scale, near-white/near-black primary
+> actions, hairline borders, one derived radius ladder, and restrained shadow
+> steps. All six theme directions now map onto an authoritative shadcn base
+> scale (neutral / mauve / zinc / taupe / mist / olive), and the classic and
+> workbench layouts were re-spaced to the same control density. Behaviour,
+> layout structure, and interactions are unchanged — this is a visual change
+> only, and it ships smaller CSS than before.
+>
+> Upstream project: **[esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)** · MIT
+
+<br/>
+
 > [!IMPORTANT]
 > **Community · 加入社区** — bilingual Discord for setup help (`#help` / `#求助`), workflow showcases, and feature ideas. → **<https://discord.gg/XF78rEME2D>**
 
@@ -251,3 +280,9 @@ issues get triaged.
 <p align="center">
   <img src=".github/sponsor/wechat-pay.jpg" alt="WeChat Pay QR code" width="180"/>
 </p>
+
+---
+
+## Acknowledgements
+
+This project is inspired and supported by the [LINUX DO](https://linux.do) community.
